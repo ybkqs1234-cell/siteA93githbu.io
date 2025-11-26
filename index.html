@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>二次元壁紙共有サイト - Pixiv Wall</title>
+    <style>
+        body { font-family: 'Helvetica', sans-serif; background: #f5f5f5; margin: 0; padding: 20px; }
+        .header { text-align: center; color: #9370db; margin-bottom: 30px; }
+        .wallpaper-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .wallpaper-item { border-radius: 8px; overflow: hidden; box-shadow: 0 3px 10px rgba(0,0,0,0.1); cursor: pointer; }
+        .wallpaper-item img { width: 100%; height: 200px; object-fit: cover; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>✨ 二次元壁紙共有サイト</h1>
+        <p>高画質壁紙を無料でダウンロード・共有できます</p>
+    </div>
+    <div class="wallpaper-grid">
+        <div class="wallpaper-item">
+            <img src="https://picsum.photos/300/200" alt="壁紙サンプル">
+        </div>
+        <div class="wallpaper-item">
+            <img src="https://picsum.photos/300/200?random=2" alt="壁紙サンプル">
+        </div>
+    </div>
+</body>
+</html>
